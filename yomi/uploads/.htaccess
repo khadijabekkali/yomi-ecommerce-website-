@@ -1,0 +1,11 @@
+# Block PHP execution in uploads - critical security measure
+<FilesMatch "\.php$">
+    Require all denied
+</FilesMatch>
+
+# Only allow image files
+<FilesMatch "\.(jpg|jpeg|png|webp|gif)$">
+    Require all granted
+</FilesMatch>
+
+Options -Indexes

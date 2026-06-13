@@ -1,0 +1,319 @@
+/* =============================================
+   YOMI COSMETICS — PHP Extras CSS
+   Supplements styles.css; no conflicts.
+   ============================================= */
+
+/* ─── Flash messages ───────────────────────── */
+.flash-container {
+  position: fixed;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: calc(100% - 32px);
+  max-width: 560px;
+  pointer-events: none;
+}
+
+.flash {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+  border-radius: 14px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: 0 8px 32px rgba(0,0,0,.12);
+  pointer-events: all;
+  animation: flashSlideIn .35s ease;
+}
+
+@keyframes flashSlideIn {
+  from { opacity: 0; transform: translateY(-12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.flash--success {
+  background: #f0fdf4;
+  border: 1px solid #86efac;
+  color: #15803d;
+}
+.flash--error {
+  background: #fef2f2;
+  border: 1px solid #fca5a5;
+  color: #b91c1c;
+}
+.flash--info {
+  background: #eff6ff;
+  border: 1px solid #93c5fd;
+  color: #1d4ed8;
+}
+
+.flash i { font-size: 16px; flex-shrink: 0; }
+
+.flash-close {
+  margin-left: auto;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  color: inherit;
+  opacity: .6;
+  line-height: 1;
+  padding: 0 2px;
+  flex-shrink: 0;
+}
+.flash-close:hover { opacity: 1; }
+
+/* ─── Admin badge in header ─────────────────── */
+.admin-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  background: linear-gradient(135deg, #8b5a2b, #c8a96a);
+  border-radius: 50%;
+  color: #fff;
+  font-size: 14px;
+  text-decoration: none;
+  transition: transform .2s, box-shadow .2s;
+}
+.admin-badge:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(139,90,43,.35);
+}
+
+/* ─── Header username chip ──────────────────── */
+.header-username {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--gold);
+  max-width: 80px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.header-account-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  text-decoration: none;
+  color: var(--text-dark);
+  transition: color .2s;
+}
+.header-account-link:hover { color: var(--crimson); }
+.active-icon { color: var(--crimson) !important; }
+
+/* ─── RTL support ───────────────────────────── */
+body.rtl {
+  direction: rtl;
+  font-family: "Noto Naskh Arabic", "DM Sans", sans-serif;
+}
+body.rtl .flash-close { margin-left: 0; margin-right: auto; }
+
+/* ─── Quantity pulse animation ──────────────── */
+@keyframes yomiPulse {
+  0%   { transform: translateY(0); }
+  35%  { transform: translateY(-3px); }
+  100% { transform: translateY(0); }
+}
+.yomi-pulse { animation: yomiPulse .45s ease-out; }
+
+/* ─── Stars color variable ──────────────────── */
+:root { --star-color: #f59e0b; }
+.stars { color: var(--star-color); }
+
+/* ─── Cart count badge (overrides main style) ──*/
+.cart-count {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background: var(--crimson);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4px;
+  line-height: 1;
+}
+
+/* ─── Ensure relative on cart icon ─────────── */
+header a[aria-label="Panier"] { position: relative; }
+
+/* ─── Loading spinner for form submits ──────── */
+.btn-loading {
+  position: relative;
+  pointer-events: none;
+  opacity: .8;
+}
+.btn-loading::after {
+  content: '';
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(255,255,255,.4);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin .6s linear infinite;
+}
+@keyframes spin { to { transform: translateY(-50%) rotate(360deg); } }
+
+/* =============================================
+   GLOBAL ANIMATIONS & SMOOTH SCROLL — added
+   ============================================= */
+
+/* ── Smooth scroll everywhere ── */
+html { scroll-behavior: smooth; }
+
+/* ── Page entry fade-in ── */
+body {
+  animation: pageFadeIn .38s cubic-bezier(.25,.46,.45,.94) both;
+}
+@keyframes pageFadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Product cards stagger-in on shop page ── */
+.product-card {
+  animation: cardRise .4s cubic-bezier(.25,.46,.45,.94) both;
+}
+.product-card:nth-child(1)  { animation-delay: .04s; }
+.product-card:nth-child(2)  { animation-delay: .08s; }
+.product-card:nth-child(3)  { animation-delay: .12s; }
+.product-card:nth-child(4)  { animation-delay: .16s; }
+.product-card:nth-child(5)  { animation-delay: .20s; }
+.product-card:nth-child(6)  { animation-delay: .24s; }
+.product-card:nth-child(7)  { animation-delay: .28s; }
+.product-card:nth-child(8)  { animation-delay: .32s; }
+@keyframes cardRise {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Smooth hover lift on all cards ── */
+.product-card,
+.order-card,
+.confirm-card,
+.account-card,
+.checkout-section {
+  transition: box-shadow .28s cubic-bezier(.25,.46,.45,.94),
+              transform  .28s cubic-bezier(.25,.46,.45,.94);
+}
+.product-card:hover {
+  box-shadow: 0 16px 48px rgba(0,0,0,.11);
+  transform: translateY(-4px);
+}
+
+/* ── Smooth focus ring on all inputs ── */
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(139,143,99,.2);
+  border-color: #8b8f63 !important;
+  transition: box-shadow .22s, border-color .22s;
+}
+
+/* ── Button press micro-interaction ── */
+button, .btn-auth, .add-btn, .btn-checkout, .btn-save {
+  transition: transform .16s cubic-bezier(.22,.68,0,1.2),
+              box-shadow .2s, background .2s;
+}
+button:active, .btn-auth:active, .add-btn:active,
+.btn-checkout:active, .btn-save:active {
+  transform: scale(.97) !important;
+}
+
+/* ── Smooth image zoom on hover (shop / product) ── */
+.product-img img {
+  transition: transform .45s cubic-bezier(.25,.46,.45,.94);
+}
+.product-card:hover .product-img img {
+  transform: scale(1.06);
+}
+
+/* ── Smooth underline on nav links ── */
+.y-nl, .y-nav-link {
+  transition: color .22s cubic-bezier(.25,.46,.45,.94) !important;
+}
+
+/* ── Filter sidebar links ── */
+.filter-cat-list li a,
+.filter-chip {
+  transition: color .2s, background .2s, border-color .2s, transform .18s;
+}
+.filter-chip:hover { transform: translateY(-1px); }
+
+/* ── Flash message slide-in ── */
+.flash {
+  animation: flashIn .32s cubic-bezier(.25,.46,.45,.94) both;
+}
+@keyframes flashIn {
+  from { opacity: 0; transform: translateY(-10px) scale(.97); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* ── Smooth pagination links ── */
+.pagination a {
+  transition: background .2s, color .2s, border-color .2s, transform .18s;
+}
+.pagination a:hover { transform: translateY(-1px); }
+
+/* ── RTL animation direction correction ── */
+body.rtl .product-card { animation-name: cardRiseRTL; }
+@keyframes cardRiseRTL {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Scroll reveal utility (used with JS IntersectionObserver) ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity .5s cubic-bezier(.25,.46,.45,.94),
+              transform .5s cubic-bezier(.25,.46,.45,.94);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Custom scrollbar — public pages */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #d4cfc5; border-radius: 6px; }
+::-webkit-scrollbar-thumb:hover { background: #8b8f63; }
+
+/* ── Footer SVG logo ───────────────────────── */
+.footer-logo-link {
+  display: inline-block;
+  margin-bottom: 18px;
+  text-decoration: none;
+  transition: opacity .25s, filter .25s;
+}
+.footer-logo-link:hover {
+  opacity: .82;
+  filter: brightness(1.12);
+}
+.footer-logo-svg {
+  width: 148px;
+  height: 42px;
+  display: block;
+}
+@media (max-width: 480px) {
+  .footer-logo-svg { width: 124px; height: 36px; }
+}
