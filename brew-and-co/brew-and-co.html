@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Brew &amp; Co. — Oujda, Morocco</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/brew.css"/>
+</head>
+<body>
+
+<!-- ══ NAVIGATION ══ -->
+<nav>
+  <a class="nav-logo" href="#home">Brew <span>&amp;</span> Co.</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ══ HERO ══ -->
+<section id="home">
+  <div class="hero-inner">
+    <div class="hero-tagline">Oujda, Morocco · Est. 2018</div>
+    <h1 class="hero-title">Brew <span class="amp">&amp;</span><br>Co.</h1>
+    <p class="hero-sub">
+      Locally roasted, artfully served. We source single-origin beans from across Africa and beyond, crafting each cup with intention, warmth, and a deep respect for the craft.
+    </p>
+    <div class="hero-btns">
+      <a class="btn btn-primary" href="#contact">Book a Table</a>
+      <a class="btn btn-outline" href="#menu">View Menu</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ MENU ══ -->
+<section id="menu">
+  <div class="section-label">What We Serve</div>
+  <h2 class="section-title">Our <em>Menu</em></h2>
+  <div class="divider"></div>
+  <p style="color:var(--text-mid);max-width:540px;font-size:.97rem;">
+    Every item on our menu is prepared fresh daily — from our small-batch roasted espresso to our house-baked pastries.
+  </p>
+
+  <div class="menu-grid">
+    <!-- COFFEES -->
+    <div class="menu-col">
+      <h3><span class="icon">☕</span> Coffees</h3>
+
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Espresso</div>
+          <div class="item-desc">Rich, bold shot of single-origin Ethiopian coffee</div>
+        </div>
+        <div class="item-price">15 MAD</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Double Espresso</div>
+          <div class="item-desc">Two ristretto pulls for the serious coffee lover</div>
+        </div>
+        <div class="item-price">22 MAD</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Cappuccino</div>
+          <div class="item-desc">Velvety micro-foam balanced with a bold espresso base</div>
+        </div>
+        <div class="item-price">28 MAD</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Flat White</div>
+          <div class="item-desc">Silky steamed milk poured over a double ristretto</div>
+        </div>
+        <div class="item-price">30 MAD</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Latte</div>
+          <div class="item-desc">Espresso with generous steamed milk and light foam</div>
+        </div>
+        <div class="item-price">32 MAD</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Iced Caramel Latte</div>
+          <div class="item-desc">Cold espresso, milk, housemade caramel, over ice</div>
+        </div>
+        <div class="item-price">38 MAD</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Cold Brew</div>
+          <div class="item-desc">12-hour steep, smooth and naturally sweet — served chilled</div>
+        </div>
+        <div class="item-price">35 MAD</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Moroccan Spiced Coffee</div>
+          <div class="item-desc">Espresso infused with cardamom, cinnamon &amp; ras el hanout</div>
+        </div>
+        <div class="item-price">33 MAD</div>
+      </div>
+    </div>
+
+    <!-- PASTRIES -->
+    <div class="menu-col">
+      <h3><span class="icon">🥐</span> Pastries &amp; Bites</h3>
+
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Butter Croissant</div>
+          <div class="item-desc">Flaky, golden layers baked fresh each morning</div>
+        </div>
+        <div class="item-price">18 MAD</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Almond Croissant</div>
+          <div class="item-desc">Twice-baked with almond cream filling and toasted slivers</div>
+        </div>
+        <div class="item-price">24 MAD</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Pain au Chocolat</div>
+          <div class="item-desc">Dark Valrhona chocolate wrapped in laminated pastry dough</div>
+        </div>
+        <div class="item-price">22 MAD</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Msemen Honey Toast</div>
+          <div class="item-desc">Traditional Moroccan flatbread, toasted and drizzled with local honey</div>
+        </div>
+        <div class="item-price">20 MAD</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Banana Walnut Loaf</div>
+          <div class="item-desc">House-baked slice with toasted walnuts and brown butter glaze</div>
+        </div>
+        <div class="item-price">25 MAD</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Avocado Toast</div>
+          <div class="item-desc">Sourdough, smashed avocado, chili flakes, poached egg</div>
+        </div>
+        <div class="item-price">45 MAD</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-info">
+          <div class="item-name">Seasonal Tart</div>
+          <div class="item-desc">Ask your barista — changes weekly with local produce</div>
+        </div>
+        <div class="item-price">30 MAD</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ABOUT ══ -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-text">
+      <div class="section-label">Our Story</div>
+      <h2 class="section-title">More than just <em>coffee</em></h2>
+      <div class="divider"></div>
+      <p>
+        Brew &amp; Co. was born in 2018 from a simple conviction: that the people of Oujda deserved a coffee experience as rich and layered as the city's own history. Nestled in the heart of the Old Town district, our stone-walled café quickly became a gathering point for artists, students, and travellers seeking something genuine.
+      </p>
+      <p>
+        Our roasting philosophy is built on traceability and restraint. We work directly with smallholder farms across Ethiopia, Kenya, and Colombia, selecting lots that express their terroir honestly — then roasting in small batches on our vintage Probat drum to coax out complexity without masking origin character.
+      </p>
+      <p>
+        Behind the bar you'll find our team of passionate baristas — Karim, Salma, and Youssef — each trained in specialty coffee technique and committed to the idea that every cup deserves their full attention. Pull up a chair. This is your place too.
+      </p>
+    </div>
+    <div class="about-image">
+      <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=800&q=80" alt="Barista at work at Brew & Co." loading="lazy"/>
+    </div>
+  </div>
+
+  <div class="stats-strip">
+    <div class="stat">
+      <span class="stat-num">6+</span>
+      <span class="stat-label">Origins Roasted</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">3</span>
+      <span class="stat-label">Expert Baristas</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">7 yrs</span>
+      <span class="stat-label">Serving Oujda</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══ GALLERY ══ -->
+<section id="gallery">
+  <div class="section-label">Inside Brew &amp; Co.</div>
+  <h2 class="section-title">A <em>Glimpse</em> of Our World</h2>
+  <div class="divider" style="background:linear-gradient(90deg,var(--latte),var(--sage-light))"></div>
+
+  <div class="gallery-grid">
+    <div class="g-item">
+      <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&q=80" alt="Café interior" loading="lazy"/>
+      <div class="g-overlay"><span>Our Space</span></div>
+    </div>
+    <div class="g-item">
+      <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=800&q=80" alt="Barista pouring latte art" loading="lazy"/>
+      <div class="g-overlay"><span>Latte Art</span></div>
+    </div>
+    <div class="g-item">
+      <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=800&q=80" alt="Espresso cup" loading="lazy"/>
+      <div class="g-overlay"><span>The Cup</span></div>
+    </div>
+    <div class="g-item">
+      <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=800&q=80" alt="Coffee beans" loading="lazy"/>
+      <div class="g-overlay"><span>Our Beans</span></div>
+    </div>
+    <div class="g-item">
+      <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=800&q=80" alt="Pastries display" loading="lazy"/>
+      <div class="g-overlay"><span>Daily Bakes</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CONTACT ══ -->
+<section id="contact">
+  <div class="section-label">Find Us</div>
+  <h2 class="section-title">Come Say <em>Hello</em></h2>
+  <div class="divider"></div>
+
+  <div class="contact-grid">
+    <!-- FORM -->
+    <div>
+      <p style="color:var(--text-mid);margin-bottom:1.8rem;font-size:.97rem;">
+        Want to reserve a table, host an event, or just have a question? Drop us a message and we'll get back to you within a few hours.
+      </p>
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="e.g. Fatima Zahra" required/>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="you@example.com" required/>
+        </div>
+        <div class="form-group">
+          <label for="message">Your Message</label>
+          <textarea id="message" placeholder="I'd like to book a table for 4 on Friday evening…" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p id="form-success" style="display:none;color:var(--sage);font-size:.9rem;font-weight:700;margin-top:.5rem;">
+          ✓ Message sent! We'll be in touch soon.
+        </p>
+      </form>
+    </div>
+
+    <!-- INFO -->
+    <div class="contact-info">
+      <div class="info-block">
+        <h4>📍 Address</h4>
+        <p>
+          14 Rue Sidi Ziane, Medina<br/>
+          Oujda 60000, Oriental, Morocco<br/>
+          <em style="font-size:.82rem;color:var(--caramel);">Near Bab Sidi Abdelouahed, Old Town district</em>
+        </p>
+      </div>
+      <div class="info-block">
+        <h4>📞 Phone</h4>
+        <a href="tel:+212536700000">+212 536 70 00 00</a>
+      </div>
+      <div class="info-block">
+        <h4>🕐 Hours</h4>
+        <p>
+          Monday – Friday: 7:30 AM – 9:00 PM<br/>
+          Saturday – Sunday: 8:00 AM – 10:00 PM
+        </p>
+      </div>
+      <div class="info-block">
+        <h4>Follow Along</h4>
+        <div class="social-links">
+          <a class="social-link" href="https://instagram.com" target="_blank" rel="noopener">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            Instagram
+          </a>
+          <a class="social-link" href="https://facebook.com" target="_blank" rel="noopener">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            Facebook
+          </a>
+        </div>
+      </div>
+
+      <div class="map-placeholder">
+        <div class="map-icon">🗺️</div>
+        <p>
+          We're located in the <strong>Medina (Old Town)</strong> of Oujda, a short walk from Place du 16 Août.<br/><br/>
+          <a href="https://www.google.com/maps/search/Oujda+Medina+café" target="_blank" rel="noopener">
+            Open in Google Maps →
+          </a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <p>© 2025 <span>Brew &amp; Co.</span> · 14 Rue Sidi Ziane, Oujda, Morocco · Crafted with ☕ &amp; love</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
