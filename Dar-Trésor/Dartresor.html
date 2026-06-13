@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dar Trésor – Authentic Moroccan cuisine in the heart of Fes Medina. Experience traditional tagines, couscous, and Moroccan hospitality in a stunning riad setting." />
+  <meta name="keywords" content="Moroccan restaurant Fes, Dar Tresor, Medina Fes, tagine, couscous, Moroccan food, riad restaurant" />
+  <title>Dar Trésor – Authentic Moroccan Restaurant, Fes Medina</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Almendra:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/css.css">
+</head>
+<body>
+
+  <!-- ========================
+       LOADING SCREEN
+  ========================= -->
+  <div id="loader" role="status" aria-label="Loading">
+    <div class="loader-logo">✦ Dar Trésor ✦</div>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    <p style="font-family:var(--font-arabic);color:var(--gold-dark);font-size:1.1rem;">دار الكنز</p>
+  </div>
+
+  <!-- ========================
+       NAVBAR
+  ========================= -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Dar Trésor Home">
+        <span class="nav-logo-ar">دار الكنز</span>
+        <span class="nav-logo-en">Dar <span>Trésor</span></span>
+      </a>
+
+      <ul class="nav-links" role="menubar">
+        <li><a href="#about" role="menuitem" data-i18n="nav.about">About</a></li>
+        <li><a href="#menu" role="menuitem" data-i18n="nav.menu">Menu</a></li>
+        <li><a href="#experience" role="menuitem" data-i18n="nav.experience">Experience</a></li>
+        <li><a href="#reservation" role="menuitem" data-i18n="nav.reservation">Reservation</a></li>
+        <li><a href="#location" role="menuitem" data-i18n="nav.location">Location</a></li>
+        <li><a href="#contact" role="menuitem" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="lang-switcher" role="group" aria-label="Language">
+          <button class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
+          <button class="lang-btn" data-lang="ar" aria-pressed="false">AR</button>
+        </div>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="#reservation" class="btn-reserve" data-i18n="nav.book">Book a Table</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation" aria-hidden="true">
+    <a href="#about" class="mobile-nav-link" data-i18n="nav.about">About</a>
+    <a href="#menu" class="mobile-nav-link" data-i18n="nav.menu">Menu</a>
+    <a href="#experience" class="mobile-nav-link" data-i18n="nav.experience">Experience</a>
+    <a href="#reservation" class="mobile-nav-link" data-i18n="nav.reservation">Reservation</a>
+    <a href="#location" class="mobile-nav-link" data-i18n="nav.location">Location</a>
+    <a href="#contact" class="mobile-nav-link" data-i18n="nav.contact">Contact</a>
+    <div class="lang-switcher" role="group">
+      <button class="lang-btn active" data-lang="en">EN</button>
+      <button class="lang-btn" data-lang="fr">FR</button>
+      <button class="lang-btn" data-lang="ar">AR</button>
+    </div>
+  </div>
+
+  <!-- ========================
+       HERO
+  ========================= -->
+  <section id="hero" aria-label="Welcome to Dar Trésor">
+    <div class="hero-bg" role="img" aria-label="Moroccan riad interior with ornate architecture"></div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-eyebrow reveal">
+          <div class="hero-eyebrow-line"></div>
+          <span data-i18n="hero.eyebrow">Est. 2008 · Fes Medina</span>
+        </div>
+
+        <h1 class="hero-title reveal" style="transition-delay:0.1s">
+          Dar <span style="color:var(--gold)">Trésor</span>
+          <span class="hero-title-ar" data-i18n="hero.titleAr">دار الكنز</span>
+        </h1>
+
+        <p class="hero-tagline reveal" style="transition-delay:0.2s" data-i18n="hero.tagline">
+          Authentic Moroccan Taste in the Heart of Fes Medina
+        </p>
+
+        <div class="hero-ctas reveal" style="transition-delay:0.3s">
+          <a href="#menu" class="btn-primary">
+            <i class="fas fa-utensils"></i>
+            <span data-i18n="hero.cta1">View Our Menu</span>
+          </a>
+          <a href="#reservation" class="btn-outline">
+            <i class="far fa-calendar-alt"></i>
+            <span data-i18n="hero.cta2">Book a Table</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-stats" aria-label="Restaurant highlights">
+      <div class="hero-stat">
+        <strong class="hero-stat-num">15+</strong>
+        <span class="hero-stat-label" data-i18n="hero.stat1">Years of Tradition</span>
+      </div>
+      <div class="hero-stat">
+        <strong class="hero-stat-num">4.9</strong>
+        <span class="hero-stat-label" data-i18n="hero.stat2">Guest Rating</span>
+      </div>
+      <div class="hero-stat">
+        <strong class="hero-stat-num">50+</strong>
+        <span class="hero-stat-label" data-i18n="hero.stat3">Moroccan Dishes</span>
+      </div>
+    </div>
+
+    <a href="#about" class="hero-scroll" aria-label="Scroll down">
+      <i class="fas fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ========================
+       ABOUT
+  ========================= -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="about-grid">
+
+        <div class="about-images reveal-left">
+          <img
+            class="about-img-main"
+            src="https://images.unsplash.com/photo-1539635278303-d4002c07eae3?w=800&auto=format&fit=crop"
+            alt="Traditional Moroccan riad courtyard with mosaic tiles and fountain"
+            loading="lazy"
+          />
+          <img
+            class="about-img-secondary"
+            src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500&auto=format&fit=crop"
+            alt="Authentic Moroccan tagine dish"
+            loading="lazy"
+          />
+          <div class="about-badge" aria-label="15 years of authentic experience">
+            <strong>15</strong>
+            Years of Authentic Experience
+          </div>
+        </div>
+
+        <div class="about-text reveal-right">
+          <span class="section-label" data-i18n="about.label">Our Story</span>
+          <div class="divider"><span class="ornament">✦</span></div>
+          <h2 class="section-title" id="about-title" data-i18n="about.title">
+            A Hidden Treasure <br>in the <span>Ancient Medina</span>
+          </h2>
+          <p class="section-intro" style="margin-top:1.5rem" data-i18n="about.p1">
+            Nestled in the winding lanes of the UNESCO World Heritage Fes el-Bali Medina, Dar Trésor has been a sanctuary of Moroccan culinary tradition since 2008. Our name — meaning "House of Treasure" — reflects the hidden gem you discover when you step through our ancient carved doorway.
+          </p>
+          <p class="section-intro" style="margin-top:1rem" data-i18n="about.p2">
+            Within our centuries-old riad, under hand-painted cedarwood ceilings and surrounded by intricate zellige tilework, every meal becomes a journey into the soul of Fassi cuisine.
+          </p>
+
+          <div class="about-features">
+            <div class="about-feature">
+              <div class="about-feature-icon"><i class="fas fa-star"></i></div>
+              <div>
+                <h4 data-i18n="about.f1h">Riad Setting</h4>
+                <p data-i18n="about.f1p">Dine in an authentic 18th-century riad with stunning courtyard views.</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon"><i class="fas fa-fire-alt"></i></div>
+              <div>
+                <h4 data-i18n="about.f2h">Family Recipes</h4>
+                <p data-i18n="about.f2p">Dishes passed down through generations of Fassi culinary tradition.</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon"><i class="fas fa-leaf"></i></div>
+              <div>
+                <h4 data-i18n="about.f3h">Fresh & Local</h4>
+                <p data-i18n="about.f3p">Sourced daily from the vibrant souks and gardens of Fes.</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon"><i class="fas fa-heart"></i></div>
+              <div>
+                <h4 data-i18n="about.f4h">True Hospitality</h4>
+                <p data-i18n="about.f4p">Warm Moroccan welcome — you are always a cherished guest.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================
+       MENU
+  ========================= -->
+  <section id="menu" aria-labelledby="menu-title">
+    <div class="container">
+      <div class="menu-header reveal">
+        <span class="section-label" data-i18n="menu.label">Culinary Journey</span>
+        <div class="divider"><span class="ornament">✦</span></div>
+        <h2 class="section-title" id="menu-title" data-i18n="menu.title">
+          Our <span>Menu</span>
+        </h2>
+        <p class="section-intro" style="margin:1rem auto 0;text-align:center" data-i18n="menu.subtitle">
+          A symphony of spices, slow-cooked aromas, and ancient Moroccan flavors crafted with love.
+        </p>
+      </div>
+
+      <div class="menu-tabs reveal" role="tablist" aria-label="Menu categories">
+        <button class="menu-tab active" data-cat="starters" role="tab" aria-selected="true" data-i18n="menu.cat1">Starters</button>
+        <button class="menu-tab" data-cat="tagines" role="tab" aria-selected="false" data-i18n="menu.cat2">Tagines</button>
+        <button class="menu-tab" data-cat="couscous" role="tab" aria-selected="false" data-i18n="menu.cat3">Couscous</button>
+        <button class="menu-tab" data-cat="desserts" role="tab" aria-selected="false" data-i18n="menu.cat4">Desserts</button>
+        <button class="menu-tab" data-cat="drinks" role="tab" aria-selected="false" data-i18n="menu.cat5">Drinks</button>
+      </div>
+
+      <!-- STARTERS -->
+      <div class="menu-category active menu-grid" id="cat-starters" role="tabpanel">
+        <div class="menu-card reveal">
+          <div class="menu-card-body">
+            <span class="menu-card-ar">حريرة</span>
+            <h3 class="menu-card-name">Harira Soup</h3>
+            <p class="menu-card-desc">Traditional Moroccan tomato, lentil and chickpea soup, fragrant with coriander, saffron and a touch of lemon.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">35 MAD</span>
+              <span class="menu-card-badge">Signature</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal" style="transition-delay:0.1s">
+          <div class="menu-card-body">
+            <span class="menu-card-ar">بسطيلة بالدجاج</span>
+            <h3 class="menu-card-name">Chicken Bastilla</h3>
+            <p class="menu-card-desc">Crispy warqa pastry filled with tender slow-cooked chicken, almonds, egg, and fragrant ras el hanout. Dusted with cinnamon and powdered sugar.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">65 MAD</span>
+              <span class="menu-card-badge">Chef's Pick</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal" style="transition-delay:0.2s">
+          <div class="menu-card-body">
+            <span class="menu-card-ar">سلطة مغربية</span>
+            <h3 class="menu-card-name">Moroccan Salad Trio</h3>
+            <p class="menu-card-desc">Three seasonal salads: roasted aubergine with cumin, carrot with orange blossom water, and spiced tomato zaalouk.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">45 MAD</span>
+              <span class="menu-card-badge">Vegetarian</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal" style="transition-delay:0.3s">
+          <div class="menu-card-body">
+            <span class="menu-card-ar">بريوات باللحم</span>
+            <h3 class="menu-card-name">Briouates au Kefta</h3>
+            <p class="menu-card-desc">Crispy golden triangles of warqa pastry filled with seasoned minced meat, herbs and spices. Served with harissa dip.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">55 MAD</span>
+              <span class="menu-card-badge">Popular</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAGINES -->
+      <div class="menu-category menu-grid" id="cat-tagines" role="tabpanel">
+        <div class="menu-card reveal">
+          <div class="menu-card-body">
+            <span class="menu-card-ar">طاجين الخروف بالبرقوق</span>
+            <h3 class="menu-card-name">Lamb & Prune Tagine</h3>
+            <p class="menu-card-desc">Slow-braised tender lamb with sweet prunes, caramelized onions, toasted almonds and a honey-saffron sauce.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">120 MAD</span>
+              <span class="menu-card-badge">Signature</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal" style="transition-delay:0.1s">
+          <div class="menu-card-body">
+            <span class="menu-card-ar">طاجين الدجاج بالزيتون</span>
+            <h3 class="menu-card-name">Chicken & Olive Tagine</h3>
+            <p class="menu-card-desc">Free-range chicken marinated in chermoula, slow-cooked with preserved lemon, green olives and aromatic herbs.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">100 MAD</span>
+              <span class="menu-card-badge">Most Loved</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal" style="transition-delay:0.2s">
+          <div class="menu-card-body">
+            <span class="menu-card-ar">طاجين الخضروات</span>
+            <h3 class="menu-card-name">Vegetable Tagine</h3>
+            <p class="menu-card-desc">Garden medley of seasonal vegetables — carrots, zucchini, chickpeas, potato — in an aromatic tomato and spice broth.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">80 MAD</span>
+              <span class="menu-card-badge">Vegan</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal" style="transition-delay:0.3s">
+          <div class="menu-card-body">
+            <span class="menu-card-ar">طاجين السمك</span>
+            <h3 class="menu-card-name">Fish Tagine</h3>
+            <p class="menu-card-desc">Fresh white fish from Oualidia nestled on a bed of chermoula sauce with peppers, tomatoes and olives.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">110 MAD</span>
+              <span class="menu-card-badge">Seasonal</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- COUSCOUS -->
+      <div class="menu-category menu-grid" id="cat-couscous" role="tabpanel">
+        <div class="menu-card reveal">
+          <div class="menu-card-body">
+            <span class="menu-card-ar">كسكس بالخروف</span>
+            <h3 class="menu-card-name">Royal Lamb Couscous</h3>
+            <p class="menu-card-desc">Traditional Friday couscous: hand-rolled semolina crowned with fall-off-the-bone lamb, seven vegetables and a rich onion-raisin tfaya sauce.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">130 MAD</span>
+              <span class="menu-card-badge">Signature</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal" style="transition-delay:0.1s">
+          <div class="menu-card-body">
+            <span class="menu-card-ar">كسكس بالدجاج</span>
+            <h3 class="menu-card-name">Chicken Couscous</h3>
+            <p class="menu-card-desc">Steamed couscous with roasted chicken, caramelized onions, raisins and a warming blend of spices. Served with buttermilk on the side.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">110 MAD</span>
+              <span class="menu-card-badge">Classic</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal" style="transition-delay:0.2s">
+          <div class="menu-card-body">
+            <span class="menu-card-ar">كسكس بالخضر</span>
+            <h3 class="menu-card-name">Garden Vegetable Couscous</h3>
+            <p class="menu-card-desc">Light yet nourishing couscous with seven seasonal vegetables, aromatic broth, and drizzled with herbed olive oil.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">85 MAD</span>
+              <span class="menu-card-badge">Vegan</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DESSERTS -->
+      <div class="menu-category menu-grid" id="cat-desserts" role="tabpanel">
+        <div class="menu-card reveal">
+          <div class="menu-card-body">
+            <span class="menu-card-ar">كنافة بالمكسرات</span>
+            <h3 class="menu-card-name">Knafeh with Pistachios</h3>
+            <p class="menu-card-desc">Warm shredded pastry soaked in rose water syrup with a creamy cheese filling, topped with crushed pistachios and gold leaf.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">45 MAD</span>
+              <span class="menu-card-badge">Popular</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal" style="transition-delay:0.1s">
+          <div class="menu-card-body">
+            <span class="menu-card-ar">شباكية بالعسل</span>
+            <h3 class="menu-card-name">Chebakia au Miel</h3>
+            <p class="menu-card-desc">Flower-shaped fried pastry coated in fragrant honey and sprinkled with sesame seeds — a beloved Moroccan sweet.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">30 MAD</span>
+              <span class="menu-card-badge">Traditional</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal" style="transition-delay:0.2s">
+          <div class="menu-card-body">
+            <span class="menu-card-ar">طبق الفواكه</span>
+            <h3 class="menu-card-name">Seasonal Fruit Platter</h3>
+            <p class="menu-card-desc">A generous selection of fresh local fruits, drizzled with orange blossom water and a dusting of cinnamon.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">35 MAD</span>
+              <span class="menu-card-badge">Light</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DRINKS -->
+      <div class="menu-category menu-grid" id="cat-drinks" role="tabpanel">
+        <div class="menu-card reveal">
+          <div class="menu-card-body">
+            <span class="menu-card-ar">أتاي بالنعناع</span>
+            <h3 class="menu-card-name">Moroccan Mint Tea</h3>
+            <p class="menu-card-desc">The Moroccan whisky — premium green tea steeped with fresh mint and poured high from a silver teapot. Sweet, aromatic, unforgettable.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">20 MAD</span>
+              <span class="menu-card-badge">Ceremony</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal" style="transition-delay:0.1s">
+          <div class="menu-card-body">
+            <span class="menu-card-ar">قهوة مغربية</span>
+            <h3 class="menu-card-name">Moroccan Spiced Coffee</h3>
+            <p class="menu-card-desc">Rich dark coffee blended with ras el hanout spices — cardamom, clove, and cinnamon — served with a curl of orange zest.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">25 MAD</span>
+              <span class="menu-card-badge">Specialty</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal" style="transition-delay:0.2s">
+          <div class="menu-card-body">
+            <span class="menu-card-ar">عصير الرمان</span>
+            <h3 class="menu-card-name">Fresh Pomegranate Juice</h3>
+            <p class="menu-card-desc">Pure pressed pomegranate from local orchards. Vibrant, refreshing, and served over crushed ice with a sprig of mint.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">30 MAD</span>
+              <span class="menu-card-badge">Fresh</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card reveal" style="transition-delay:0.3s">
+          <div class="menu-card-body">
+            <span class="menu-card-ar">عصير الجوز</span>
+            <h3 class="menu-card-name">Avocado Milk Smoothie</h3>
+            <p class="menu-card-desc">Creamy blend of ripe avocado, chilled milk, honey and a hint of rose water. A Moroccan favourite at any hour.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">35 MAD</span>
+              <span class="menu-card-badge">Popular</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================
+       EXPERIENCE / GALLERY
+  ========================= -->
+  <section id="experience" aria-labelledby="experience-title">
+    <div class="container">
+      <div class="reveal" style="text-align:center;margin-bottom:3rem">
+        <span class="section-label" data-i18n="gallery.label">Visual Journey</span>
+        <div class="divider"><span class="ornament">✦</span></div>
+        <h2 class="section-title" id="experience-title" data-i18n="gallery.title">The Dar Trésor <span>Experience</span></h2>
+      </div>
+    </div>
+
+    <div class="gallery-strip" id="galleryStrip" role="list" aria-label="Restaurant gallery">
+      <div class="gallery-item reveal" role="listitem">
+        <img src="https://images.unsplash.com/photo-1539635278303-d4002c07eae3?w=600&auto=format&fit=crop" alt="Moroccan riad courtyard" loading="lazy" />
+        <div class="gallery-item-overlay"><span class="gallery-item-title">The Riad Courtyard</span></div>
+      </div>
+      <div class="gallery-item reveal" style="transition-delay:0.1s" role="listitem">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&auto=format&fit=crop" alt="Authentic Moroccan tagine" loading="lazy" />
+        <div class="gallery-item-overlay"><span class="gallery-item-title">Lamb Tagine</span></div>
+      </div>
+      <div class="gallery-item reveal" style="transition-delay:0.2s" role="listitem">
+        <img src="https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=600&auto=format&fit=crop" alt="Moroccan interior architecture" loading="lazy" />
+        <div class="gallery-item-overlay"><span class="gallery-item-title">Zellige Architecture</span></div>
+      </div>
+      <div class="gallery-item reveal" style="transition-delay:0.3s" role="listitem">
+        <img src="https://images.unsplash.com/photo-1578898887932-dce23a595ad4?w=600&auto=format&fit=crop" alt="Moroccan mint tea ceremony" loading="lazy" />
+        <div class="gallery-item-overlay"><span class="gallery-item-title">Tea Ceremony</span></div>
+      </div>
+      <div class="gallery-item reveal" style="transition-delay:0.4s" role="listitem">
+        <img src="https://images.unsplash.com/photo-1541518763669-27fef04b14ea?w=600&auto=format&fit=crop" alt="Moroccan spices in the souk" loading="lazy" />
+        <div class="gallery-item-overlay"><span class="gallery-item-title">Souk Spices</span></div>
+      </div>
+      <div class="gallery-item reveal" style="transition-delay:0.5s" role="listitem">
+        <img src="https://images.unsplash.com/photo-1568051243851-f9b136146e97?w=600&auto=format&fit=crop" alt="Couscous dish" loading="lazy" />
+        <div class="gallery-item-overlay"><span class="gallery-item-title">Friday Couscous</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================
+       TESTIMONIALS
+  ========================= -->
+  <section id="testimonials" aria-labelledby="testimonials-title">
+    <div class="container">
+      <div class="reveal" style="text-align:center">
+        <span class="section-label" data-i18n="reviews.label">Guest Reviews</span>
+        <div class="divider"><span class="ornament">✦</span></div>
+        <h2 class="section-title" id="testimonials-title" data-i18n="reviews.title">What Our <span>Guests Say</span></h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"The most magical dining experience of our entire Morocco trip. The lamb tagine was extraordinary — complex, fragrant, and deeply satisfying. The riad setting took our breath away."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SC</div>
+            <div>
+              <div class="testimonial-name">Sophie Chen</div>
+              <div class="testimonial-origin">Paris, France · TripAdvisor</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal" style="transition-delay:0.15s">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"We came for the food and stayed for the atmosphere. The bastilla is unlike anything we've tasted — a perfect balance of sweet and savoury. The mint tea ceremony was unforgettable."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">JM</div>
+            <div>
+              <div class="testimonial-name">James Miller</div>
+              <div class="testimonial-origin">London, UK · Google Reviews</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal" style="transition-delay:0.3s">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"Un dîner inoubliable dans un cadre somptueux. Le couscous royal était parfait et le service chaleureux. Dar Trésor est une vraie pépite cachée au cœur de la médina."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">LB</div>
+            <div>
+              <div class="testimonial-name">Laure Bonnard</div>
+              <div class="testimonial-origin">Lyon, France · Booking.com</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================
+       RESERVATION
+  ========================= -->
+  <section id="reservation" aria-labelledby="reservation-title">
+    <div class="container">
+      <div class="reservation-inner">
+
+        <div class="reservation-info reveal-left">
+          <span class="section-label" data-i18n="reservation.label">Reserve Your Table</span>
+          <div class="divider"><span class="ornament">✦</span></div>
+          <h2 class="section-title" id="reservation-title" data-i18n="reservation.title">
+            A Table is <br>Waiting <span>For You</span>
+          </h2>
+          <p style="margin-top:1.5rem" data-i18n="reservation.desc">
+            Reserve your place in the heart of Fes Medina. Whether it's an intimate dinner, a family celebration, or a cultural experience, we'll ensure every detail is perfect.
+          </p>
+
+          <div class="reservation-highlights" style="margin-top:2rem">
+            <div class="res-highlight">
+              <i class="fas fa-phone"></i>
+              <span>+212 535 XXX XXX</span>
+            </div>
+            <div class="res-highlight">
+              <i class="fas fa-envelope"></i>
+              <span>reservations@dartresor.ma</span>
+            </div>
+            <div class="res-highlight">
+              <i class="fas fa-clock"></i>
+              <span data-i18n="reservation.hours">Open daily · 12:00 – 23:00</span>
+            </div>
+            <div class="res-highlight">
+              <i class="fas fa-users"></i>
+              <span data-i18n="reservation.private">Private dining available for groups up to 30</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal-right">
+          <div class="reservation-form" id="bookingForm">
+            <h3 class="form-title" data-i18n="reservation.formTitle">Make a Reservation</h3>
+
+            <div id="formContent">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="name" data-i18n="form.name">Full Name</label>
+                  <input type="text" id="name" name="name" placeholder="Ahmed El Fassi" autocomplete="name" />
+                </div>
+                <div class="form-group">
+                  <label for="guests" data-i18n="form.guests">Number of Guests</label>
+                  <select id="guests" name="guests">
+                    <option value="">Select guests</option>
+                    <option value="1">1 Person</option>
+                    <option value="2">2 People</option>
+                    <option value="3-4">3–4 People</option>
+                    <option value="5-8">5–8 People</option>
+                    <option value="9+">9+ People</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="email" data-i18n="form.email">Email Address</label>
+                  <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" />
+                </div>
+                <div class="form-group">
+                  <label for="phone" data-i18n="form.phone">Phone Number</label>
+                  <input type="tel" id="phone" name="phone" placeholder="+212 6XX XXX XXX" autocomplete="tel" />
+                </div>
+                <div class="form-group">
+                  <label for="date" data-i18n="form.date">Date</label>
+                  <input type="date" id="date" name="date" />
+                </div>
+                <div class="form-group">
+                  <label for="time" data-i18n="form.time">Time</label>
+                  <select id="time" name="time">
+                    <option value="">Select time</option>
+                    <option>12:00</option><option>12:30</option>
+                    <option>13:00</option><option>13:30</option>
+                    <option>14:00</option><option>19:00</option>
+                    <option>19:30</option><option>20:00</option>
+                    <option>20:30</option><option>21:00</option>
+                    <option>21:30</option>
+                  </select>
+                </div>
+                <div class="form-group full">
+                  <label for="notes" data-i18n="form.notes">Special Requests</label>
+                  <textarea id="notes" name="notes" placeholder="Dietary requirements, occasions, seating preferences..."></textarea>
+                </div>
+              </div>
+
+              <button type="button" class="btn-submit" onclick="submitForm()">
+                <i class="fas fa-paper-plane"></i>
+                <span data-i18n="form.submit">Confirm Reservation</span>
+              </button>
+            </div>
+
+            <div class="form-success" id="formSuccess">
+              <i class="fas fa-check-circle"></i>
+              <h3 data-i18n="form.successTitle">Reservation Received!</h3>
+              <p data-i18n="form.successMsg">Thank you! We'll confirm your table within 2 hours. We look forward to welcoming you to Dar Trésor.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================
+       LOCATION
+  ========================= -->
+  <section id="location" aria-labelledby="location-title">
+    <div class="container">
+      <div class="reveal" style="text-align:center;margin-bottom:4rem">
+        <span class="section-label" data-i18n="location.label">Find Us</span>
+        <div class="divider"><span class="ornament">✦</span></div>
+        <h2 class="section-title" id="location-title" data-i18n="location.title">
+          In the Heart of <span>Fes Medina</span>
+        </h2>
+      </div>
+
+      <div class="location-grid">
+        <div class="location-details reveal-left">
+          <div class="location-item">
+            <div class="location-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4 data-i18n="location.address">Address</h4>
+              <p>12 Derb Trésor, Talaa Kebira<br>Fes el-Bali Medina, 30000 Fes<br>Kingdom of Morocco</p>
+            </div>
+          </div>
+
+          <div class="location-item">
+            <div class="location-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h4 data-i18n="location.hours">Opening Hours</h4>
+              <table class="hours-table" aria-label="Opening hours">
+                <tbody>
+                  <tr><td>Monday – Friday</td><td>12:00 – 23:00</td></tr>
+                  <tr><td>Saturday</td><td>11:00 – 23:30</td></tr>
+                  <tr class="today"><td>Sunday</td><td>11:00 – 22:00</td></tr>
+                  <tr><td colspan="2" style="font-size:0.8rem;padding-top:0.8rem;color:var(--gold)">Ramadan hours may vary</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="location-item">
+            <div class="location-icon"><i class="fas fa-directions"></i></div>
+            <div>
+              <h4 data-i18n="location.howToGet">How to Get Here</h4>
+              <p data-i18n="location.directions">Enter Bab Bou Jeloud (Blue Gate) and follow Talaa Kebira. Look for the carved cedar door with our lantern. Parking available at Place R'cif.</p>
+            </div>
+          </div>
+
+          <a
+            href="https://www.google.com/maps/dir/?api=1&destination=Fes+el-Bali+Medina+Fes+Morocco"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-directions"
+            aria-label="Get directions to Dar Trésor on Google Maps"
+          >
+            <i class="fas fa-map-marked-alt"></i>
+            <span data-i18n="location.getDirections">Get Directions</span>
+          </a>
+        </div>
+
+        <div class="location-map reveal-right" role="region" aria-label="Map showing Dar Trésor location in Fes Medina">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3310.3567!2d-4.9785!3d34.0638!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd9f8b4e8e8e8e8e%3A0x8e8e8e8e8e8e8e8e!2sFes%20el-Bali%20Medina%2C%20Fes%2C%20Morocco!5e0!3m2!1sen!2sma!4v1700000000000!5m2!1sen!2sma"
+            allowfullscreen=""
+            loading="lazy"
+            title="Dar Trésor location map - Fes Medina, Morocco"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================
+       CONTACT
+  ========================= -->
+  <section id="contact" aria-labelledby="contact-title" style="background:var(--bg-mid);padding:7rem 0">
+    <div class="container">
+      <div class="reveal" style="text-align:center;margin-bottom:1rem">
+        <span class="section-label" data-i18n="contact.label">Get in Touch</span>
+        <div class="divider"><span class="ornament">✦</span></div>
+        <h2 class="section-title" id="contact-title" data-i18n="contact.title">
+          We'd Love to <span>Hear From You</span>
+        </h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card reveal">
+          <div class="contact-card-icon"><i class="fas fa-phone-alt"></i></div>
+          <h4 data-i18n="contact.phone">Phone</h4>
+          <p>+212 535 XXX XXX<br>+212 6XX XXX XXX</p>
+        </div>
+
+        <div class="contact-card reveal" style="transition-delay:0.1s">
+          <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+          <h4 data-i18n="contact.email">Email</h4>
+          <p>info@dartresor.ma<br>reservations@dartresor.ma</p>
+        </div>
+
+        <div class="contact-card reveal" style="transition-delay:0.2s">
+          <div class="contact-card-icon"><i class="fas fa-share-alt"></i></div>
+          <h4 data-i18n="contact.social">Follow Us</h4>
+          <p data-i18n="contact.socialSub">Moments of Moroccan magic</p>
+          <div class="social-links" role="list" aria-label="Social media links">
+            <a href="#" class="social-link" aria-label="Follow us on Instagram" role="listitem">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Follow us on Facebook" role="listitem">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Follow us on TripAdvisor" role="listitem">
+              <i class="fab fa-tripadvisor"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Follow us on WhatsApp" role="listitem">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================
+       FOOTER
+  ========================= -->
+  <footer id="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-brand-logo">Dar <span>Trésor</span></div>
+          <p class="footer-ar" style="font-family:var(--font-arabic);font-size:1rem;color:var(--gold);margin-top:0.3rem">دار الكنز · فاس</p>
+          <p data-i18n="footer.desc">A hidden treasure in the ancient Medina of Fes — where Moroccan culinary heritage and timeless hospitality live on.</p>
+          <div class="social-links" style="justify-content:flex-start;margin-top:1.2rem">
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+            <a href="#" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h5 data-i18n="footer.explore">Explore</h5>
+          <ul>
+            <li><a href="#about" data-i18n="nav.about">About Us</a></li>
+            <li><a href="#menu" data-i18n="nav.menu">Our Menu</a></li>
+            <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5 data-i18n="footer.visit">Visit Us</h5>
+          <ul>
+            <li><a href="#reservation" data-i18n="nav.reservation">Reservations</a></li>
+            <li><a href="#location" data-i18n="nav.location">Location</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+            <li><a href="#location">Opening Hours</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5 data-i18n="footer.legal">Legal</h5>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Accessibility</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 <a href="#">Dar Trésor</a>. All rights reserved. <span style="color:var(--text-dim)">Crafted with ✦ in Fes, Morocco.</span></p>
+        <p style="color:var(--text-dim)">12 Derb Trésor, Talaa Kebira, Fes el-Bali, Morocco</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================
+       TOAST NOTIFICATION
+  ========================= -->
+  <div id="toast" role="alert" aria-live="polite">
+    <i class="fas fa-check-circle"></i>
+    <span id="toastMsg">Action completed!</span>
+  </div>
+
+<script src="js/js.js"></script>
+
+</body>
+</html>
